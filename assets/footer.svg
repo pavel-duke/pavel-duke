@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 82" font-family="monospace" font-weight="bold">
+<title>End of transmission</title>
+<style>@media(prefers-reduced-motion:no-preference){
+.blink{animation:pulse 1.6s steps(2) infinite}
+.boot{animation:pulse 8s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:.32}25%,85%{opacity:1}}
+.scan{animation:sweep 18s linear infinite}
+@keyframes sweep{to{transform:translateX(795px)}}
+}</style>
+<rect x="0" y="0" width="840" height="82" fill="#050505"/><text x="24" y="50" font-size="21" fill="#E5E5E5">▪ SYSTEM OPERATIONAL</text><text x="535" y="50" font-size="22" fill="#888888">END OF TRANSMISSION</text></svg>

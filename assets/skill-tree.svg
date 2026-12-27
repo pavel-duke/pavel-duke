@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 190" font-family="monospace" font-weight="bold">
+<title>Engineering disciplines</title>
+<style>@media(prefers-reduced-motion:no-preference){
+.blink{animation:pulse 1.6s steps(2) infinite}
+.boot{animation:pulse 8s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:.32}25%,85%{opacity:1}}
+.scan{animation:sweep 18s linear infinite}
+@keyframes sweep{to{transform:translateX(795px)}}
+}</style>
+<rect x="0" y="0" width="840" height="190" fill="#050505"/><rect x="418" y="24" width="4" height="162" fill="#888888"/><rect x="390" y="23" width="60" height="2" fill="#888888"/><rect x="36" y="16" width="14" height="14" fill="#E5E5E5"/><text x="64" y="32" font-size="24" fill="#E5E5E5">AI &amp; Agents</text><rect x="390" y="23" width="60" height="2" fill="#888888"/><rect x="456" y="16" width="14" height="14" fill="#E5E5E5"/><text x="484" y="32" font-size="24" fill="#E5E5E5">Automation</text><rect x="390" y="69" width="60" height="2" fill="#888888"/><rect x="36" y="62" width="14" height="14" fill="#E5E5E5"/><text x="64" y="78" font-size="24" fill="#E5E5E5">Software Development</text><rect x="390" y="69" width="60" height="2" fill="#888888"/><rect x="456" y="62" width="14" height="14" fill="#E5E5E5"/><text x="484" y="78" font-size="24" fill="#E5E5E5">Infrastructure</text><rect x="390" y="115" width="60" height="2" fill="#888888"/><rect x="36" y="108" width="14" height="14" fill="#E5E5E5"/><text x="64" y="124" font-size="24" fill="#E5E5E5">Networking</text><rect x="390" y="115" width="60" height="2" fill="#888888"/><rect x="456" y="108" width="14" height="14" fill="#E5E5E5"/><text x="484" y="124" font-size="24" fill="#E5E5E5">API &amp; Integrations</text><rect x="390" y="161" width="60" height="2" fill="#888888"/><rect x="36" y="154" width="14" height="14" fill="#E5E5E5"/><text x="64" y="170" font-size="24" fill="#E5E5E5">Observability</text><rect x="390" y="161" width="60" height="2" fill="#888888"/><rect x="456" y="154" width="14" height="14" fill="#E5E5E5"/><text x="484" y="170" font-size="24" fill="#E5E5E5">Developer Tooling</text></svg>
