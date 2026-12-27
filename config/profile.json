@@ -1,0 +1,8 @@
+{
+  "user": "pavel-duke",
+  "name": "Pavel",
+  "alias": "flada.exe",
+  "colors": ["#050505", "#111111", "#303030", "#888888", "#E5E5E5", "#FFFFFF"],
+  "quests": ["Orchestrate AI agents with MCP and APIs.", "Automate repetitive support tasks with Python and PowerShell.", "Explore how logs and metrics can speed up troubleshooting."],
+  "projects": {}
+}
