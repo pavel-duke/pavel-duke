@@ -1,3 +1,4 @@
+from collections import Counter
 import json
 import os
 import re
@@ -133,7 +134,7 @@ for index, char in enumerate(cfg["alias"].upper()):
     for j, row in enumerate(glyphs[char]):
         for k, bit in enumerate(f"{int(row,16):04b}"):
             if bit == "1":
-                art += box(36+60*index+k*12,56+j*12,12,12,white)
+                art += box(32+58*index+k*12,56+j*12,12,12,white)
 art += label(36,179,"ENGINEERING SYSTEMS",29)
 art += '<g class="boot">' + label(36,224,"SYSTEM ONLINE",21) + ''.join(
     box(234+i*14,208,10,16,ink if i<17 else border) for i in range(19)) + '</g>'
@@ -151,7 +152,7 @@ for i, skill in enumerate(["AI & Agents","Automation","Software Development","In
     tree += box(390,y-9,60,2,muted)+box(x,y-16,14,14,ink)+label(x+28,y,skill,24)
 save("skill-tree",190,tree,"Engineering disciplines")
 items = ["Windows","Linux","Python","PowerShell","Git","GitHub","APIs","Databases"]
-icons = ["5505555055000550555055","0333035550533353555305550","0555050550555505000005550","5000005000005000500050055","0050005550050500555000500","0555050005505055000505550","5050501010010000100010101","0555055555500055555505550"]
+icons = ["5505555055000550555055","0333035550533353555305550","0555050550555505000005550","5000005000005000500050055","0050005550050500555000500","0555050005505055000505550","0555050005005005000505550","0555055555500055555505550"]
 inventory = ""
 for i, item in enumerate(items):
     x, y = 10+206*(i%4), 10+70*(i//4)
@@ -173,9 +174,10 @@ assert 360 <= len(days) <= 372
 events = json.loads(request(api+"/events/public"))
 recent = next((e["created_at"][:10]+" / "+e["type"].removesuffix("Event")
                for e in events if e["public"]), "No recent events")
-from collections import Counter
+
 languages = Counter(r["language"] for r in repos if r["language"])
-summary = f'{len(repos)} public repos    {sum(days)} contributions (1y)    {sum(r["stargazers_count"] for r in repos)} stars'
+suffix = 'y' if len(repos) == 1 else 'ies'
+summary = f'{len(repos)} public repositor{suffix}    {sum(days)} contributions (1y)    {sum(r["stargazers_count"] for r in repos)} stars'
 save("telemetry",146,label(24,38,summary,23)+label(24,82,"Top languages by repo   "+(", ".join(k for k,v in languages.most_common(3)) or "Pending"),21)+label(24,122,"Latest public event     "+recent,21),summary)
 grid = ""
 for i, count in enumerate(days):

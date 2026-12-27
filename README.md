@@ -24,7 +24,7 @@ I’m Pavel. I work in technical support and software engineering. I use logs, A
 
 ## GITHUB TELEMETRY
 
-![1 public repos    126 contributions (1y)    0 stars](assets/telemetry.svg)
+![1 public repository    126 contributions (1y)    0 stars](assets/telemetry.svg)
 
 ## CONTRIBUTION MAP
 
